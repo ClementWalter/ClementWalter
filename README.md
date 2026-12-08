@@ -3,7 +3,7 @@
 # hey, I'm Clément
 
 <a href="https://github.com/ClementWalter">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=900&color=0969DA&center=true&vCenter=true&width=620&lines=PhD+in+maths+%E2%86%92+engineer+%E2%86%92+founder;scaling+confidential+DeFi+%40+Zama;prev+cofounder+%40+Kakarot+zkEVM;own+your+connectors.;all+your+agents%2C+one+shared+history." alt="typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=900&color=0969DA&center=true&vCenter=true&width=620&lines=PhD+in+maths+%E2%86%92+engineer+%E2%86%92+founder;doing+deep+learning+since+2019;scaling+confidential+DeFi+%40+Zama;prev+cofounder+%40+Kakarot+zkEVM;own+your+connectors.;all+your+agents%2C+one+shared+history." alt="typing intro" />
 </a>
 
 <p>
@@ -42,8 +42,8 @@ A Claude Code plugin that makes you prove you understand a plan before Claude ru
 <tr>
 <td valign="top">
 
-**[stark-v](https://github.com/ClementWalter/stark-v)** &nbsp;![stars](https://img.shields.io/github/stars/ClementWalter/stark-v?style=flat&label=%E2%98%85&color=555)<br/>
-A general-purpose RISC-V rv32im zkVM built for client-side proving.
+**[keras-fsl](https://github.com/few-shot-learning/Keras-FewShotLearning)** &nbsp;![stars](https://img.shields.io/github/stars/few-shot-learning/Keras-FewShotLearning?style=flat&label=%E2%98%85&color=555) <sub>2019</sub><br/>
+State-of-the-art few-shot and metric learning in TensorFlow 2, designed for production use, not only papers. 200+ stars and 40 forks, years before "AI" meant LLMs.
 
 </td>
 <td valign="top">
@@ -68,6 +68,18 @@ Git worktrees in one place, plus a garbage collector for what they leave behind.
 </td>
 </tr>
 </table>
+
+### 🔐 zk: client-side proving
+
+Three provers I wrote or co-wrote on [Stwo](https://github.com/starkware-libs/stwo) (Circle STARKs over M31) are on the [ethproofs client-side proving benchmarks](https://ethproofs.org/csp-benchmarks). **cairo-m and stark-v are the fastest general-purpose zkVMs there**, ahead of Jolt, Miden and RISC Zero.
+
+| | what | SHA-256, 128 B | SHA-256, 2 KB |
+|---|---|---|---|
+| **[cairo-m](https://github.com/kkrt-labs/cairo-m)** | mobile-first Cairo zkVM, co-built at Kakarot | **1.3 s** prove · 10 ms verify | 2.5 s |
+| **[stark-v](https://github.com/ClementWalter/stark-v)** | general-purpose RISC-V rv32im zkVM | 1.8 s prove · 17 ms verify | **2.1 s** |
+| **[rookie-numbers](https://github.com/ClementWalter/rookie-numbers)** | hand-written Stwo AIRs and prover configs, chasing 10 MHz | 4.8 s prove | 4.8 s |
+
+<sub>Figures from ethproofs.org, Nov 2026. For comparison, Jolt takes 1.5 s / 3.4 s and RISC Zero 18.5 s.</sub>
 
 ### 🔌 the connector fleet
 
@@ -95,9 +107,17 @@ Small, read-first CLIs, each with an agent skill, that turn my real accounts int
 ### 🧭 previously
 
 - **Co-founder of [Kakarot zkEVM](https://github.com/kkrt-labs).** We built an EVM in Cairo, then [keth](https://github.com/kkrt-labs/keth), an Ethereum execution client in Cairo Zero, written almost entirely by AI and checked with hypothesis-based differential testing back in 2024.
-- **ZK proving tooling:** [cairo-vm-df](https://github.com/ClementWalter/cairo-vm-df), [rookie-numbers](https://github.com/ClementWalter/rookie-numbers) and [gas-benchmark](https://github.com/ClementWalter/gas-benchmark).
-- **Machine learning:** [Keras-FewShotLearning](https://github.com/ClementWalter/Keras-FewShotLearning) (★200+), from the days before LLMs ate everything.
-- **PhD in mathematics**, then engineering, then building companies.
+- **More ZK tooling:** [cairo-vm-df](https://github.com/ClementWalter/cairo-vm-df) and [gas-benchmark](https://github.com/ClementWalter/gas-benchmark).
+- **Deep learning since 2019:** few-shot and metric learning, open-sourced as [keras-fsl](https://github.com/few-shot-learning/Keras-FewShotLearning).
+
+### 🎓 research
+
+**PhD in applied mathematics**, Université Paris Diderot (Sorbonne Paris Cité), 2016, advised by Josselin Garnier.
+Thesis: [*Using Poisson processes for rare event simulation*](https://theses.fr/2016USPCC304).
+
+- [Moving Particles: a parallel optimal multilevel splitting method](https://arxiv.org/abs/1405.2800) (2014)
+- [Point process-based Monte Carlo estimation](https://arxiv.org/abs/1412.6368) (2014)
+- [Rare event simulation and splitting for discontinuous random variables](https://arxiv.org/abs/1507.00919) (2015)
 
 ### 📊 activity
 
