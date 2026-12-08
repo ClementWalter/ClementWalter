@@ -10,7 +10,7 @@
   <a href="https://x.com/ClementWalter"><img src="https://img.shields.io/badge/-@ClementWalter-000?style=flat&logo=x&logoColor=white" alt="X" /></a>
   <a href="https://www.linkedin.com/in/clementwalter/"><img src="https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://www.zama.org"><img src="https://img.shields.io/badge/-Zama-FFD208?style=flat&logoColor=black" alt="Zama" /></a>
-  <img src="https://komarev.com/ghpvc/?username=ClementWalter&style=flat&color=555&label=visits" alt="profile visits" />
+  <img src="https://komarev.com/ghpvc/?username=ClementWalter&style=flat&color=555555&label=visits" alt="profile visits" />
 </p>
 
 </div>
