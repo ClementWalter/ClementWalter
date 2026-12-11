@@ -96,12 +96,12 @@ Small, read-first CLIs, each with an agent skill, that turn my real accounts int
 ### 🚢 recently shipped
 
 <!-- RECENT:START -->
+- [**one-conv-cli**](https://github.com/ClementWalter/one-conv-cli) — All your LLM providers, one shared history <sub>Dec 11 · ★22</sub>
+- [**ecoledirecte-cli**](https://github.com/ClementWalter/ecoledirecte-cli) — Terminal CLI for EcoleDirecte: grades, homework, timetable and messages via the private API (uv single-file, macOS Keychain auth, handles 2FA) <sub>Dec 11 · ★1</sub>
+- [**slack-user-cli**](https://github.com/ClementWalter/slack-user-cli) — Slack User CLI — terminal access to Slack using browser session credentials <sub>Dec 11 · ★3</sub>
 - [**merkl-cli**](https://github.com/ClementWalter/merkl-cli) — Read Merkl incentive campaigns, cancellations and their confidential airdrops from the terminal <sub>Dec 10</sub>
-- [**one-conv-cli**](https://github.com/ClementWalter/one-conv-cli) — All your LLM providers, one shared history <sub>Dec 09 · ★22</sub>
 - [**worktree-cli**](https://github.com/ClementWalter/worktree-cli) — Create git worktrees in one place and garbage-collect what they leave behind (build output, trunk caches, anvil state) <sub>Dec 04</sub>
 - [**gdrive-cli**](https://github.com/ClementWalter/gdrive-cli) — Google Drive gateway CLI — docs, sheets, search, multi-account OAuth <sub>Dec 02</sub>
-- [**thread-gpt**](https://github.com/ClementWalter/thread-gpt) — Local chat UI for Claude Code where any line of an answer can start a nested, foldable thread <sub>Dec 02</sub>
-- [**doctolib-cli**](https://github.com/ClementWalter/doctolib-cli) — Read a Doctolib patient account and search practitioners' open slots from the terminal (CLI + Claude Desktop extension) <sub>Dec 01</sub>
 <!-- RECENT:END -->
 
 ### 🧭 previously
