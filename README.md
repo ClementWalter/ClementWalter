@@ -96,12 +96,12 @@ Small, read-first CLIs, each with an agent skill, that turn my real accounts int
 ### 🚢 recently shipped
 
 <!-- RECENT:START -->
-- [**lisnart**](https://github.com/ClementWalter/lisnart) — Swap faces, lyrics and voice in an existing video, everything else kept equal <sub>Dec 14</sub>
 - [**lisnart-media**](https://github.com/ClementWalter/lisnart-media) — Public scratch media for lisnart remote backends (temporary inputs) <sub>Dec 14</sub>
 - [**one-conv-cli**](https://github.com/ClementWalter/one-conv-cli) — All your LLM providers, one shared history <sub>Dec 14 · ★22</sub>
 - [**merkl-cli**](https://github.com/ClementWalter/merkl-cli) — Read Merkl incentive campaigns, cancellations and their confidential airdrops from the terminal <sub>Dec 14</sub>
 - [**gdrive-cli**](https://github.com/ClementWalter/gdrive-cli) — Google Drive gateway CLI — docs, sheets, search, multi-account OAuth <sub>Dec 14</sub>
 - [**ecoledirecte-cli**](https://github.com/ClementWalter/ecoledirecte-cli) — Terminal CLI for EcoleDirecte: grades, homework, timetable and messages via the private API (uv single-file, macOS Keychain auth, handles 2FA) <sub>Dec 11 · ★1</sub>
+- [**slack-user-cli**](https://github.com/ClementWalter/slack-user-cli) — Slack User CLI — terminal access to Slack using browser session credentials <sub>Dec 11 · ★3</sub>
 <!-- RECENT:END -->
 
 ### 🧭 previously
