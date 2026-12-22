@@ -96,12 +96,12 @@ Small, read-first CLIs, each with an agent skill, that turn my real accounts int
 ### 🚢 recently shipped
 
 <!-- RECENT:START -->
+- [**stark-v**](https://github.com/ClementWalter/stark-v) — A general purpose, RISC-V rv32im zkVM built for client side proving <sub>Dec 22 · ★16</sub>
 - [**one-conv-cli**](https://github.com/ClementWalter/one-conv-cli) — All your LLM providers, one shared history <sub>Dec 21 · ★22</sub>
 - [**merkl-cli**](https://github.com/ClementWalter/merkl-cli) — Read Merkl incentive campaigns, cancellations and their confidential airdrops from the terminal <sub>Dec 21</sub>
 - [**gdrive-cli**](https://github.com/ClementWalter/gdrive-cli) — Google Drive gateway CLI — docs, sheets, search, multi-account OAuth <sub>Dec 21</sub>
 - [**x-cli**](https://github.com/ClementWalter/x-cli) — Read X (Twitter) from the terminal as yourself: likes, bookmarks, threads, profiles, timelines, search. Read-only. <sub>Dec 19</sub>
 - [**imessage-cli**](https://github.com/ClementWalter/imessage-cli) — Read, search, and send your own iMessage / SMS history from the terminal (local chat.db reader). <sub>Dec 19 · ★1</sub>
-- [**slack-user-cli**](https://github.com/ClementWalter/slack-user-cli) — Slack User CLI — terminal access to Slack using browser session credentials <sub>Dec 19 · ★3</sub>
 <!-- RECENT:END -->
 
 ### 🧭 previously
