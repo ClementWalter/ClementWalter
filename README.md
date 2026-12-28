@@ -96,8 +96,8 @@ Small, read-first CLIs, each with an agent skill, that turn my real accounts int
 ### 🚢 recently shipped
 
 <!-- RECENT:START -->
+- [**geia-sou-patmos**](https://github.com/ClementWalter/geia-sou-patmos) — Se promener dans toute l'île de Patmos <sub>Dec 28</sub>
 - [**one-conv-cli**](https://github.com/ClementWalter/one-conv-cli) — All your LLM providers, one shared history <sub>Dec 27 · ★23</sub>
-- [**geia-sou-patmos**](https://github.com/ClementWalter/geia-sou-patmos) — Se promener dans toute l'île de Patmos <sub>Dec 27</sub>
 - [**mcp-bridge**](https://github.com/ClementWalter/mcp-bridge) — Serve the <name>-cli tools as local MCP servers for Claude Desktop and Cowork <sub>Dec 24 · ★1</sub>
 - [**gdrive-cli**](https://github.com/ClementWalter/gdrive-cli) — Google Drive gateway CLI — docs, sheets, search, multi-account OAuth <sub>Dec 24 · ★1</sub>
 - [**stark-v**](https://github.com/ClementWalter/stark-v) — A general purpose, RISC-V rv32im zkVM built for client side proving <sub>Dec 24 · ★16</sub>
