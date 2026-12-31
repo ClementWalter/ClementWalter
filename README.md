@@ -96,12 +96,12 @@ Small, read-first CLIs, each with an agent skill, that turn my real accounts int
 ### 🚢 recently shipped
 
 <!-- RECENT:START -->
+- [**jinka-cli**](https://github.com/ClementWalter/jinka-cli) — Read and manage Jinka real estate alerts and listings from the terminal <sub>Dec 31</sub>
+- [**mcp-bridge**](https://github.com/ClementWalter/mcp-bridge) — Serve the <name>-cli tools as local MCP servers for Claude Desktop and Cowork <sub>Dec 31 · ★1</sub>
 - [**geia-sou-patmos**](https://github.com/ClementWalter/geia-sou-patmos) — Se promener dans toute l'île de Patmos <sub>Dec 28</sub>
 - [**slack-user-cli**](https://github.com/ClementWalter/slack-user-cli) — Slack User CLI — terminal access to Slack using browser session credentials <sub>Dec 28 · ★4</sub>
 - [**mermoz**](https://github.com/ClementWalter/mermoz) — Fast, local-first, agent-native email client for macOS — email as issues <sub>Dec 28</sub>
-- [**one-conv-cli**](https://github.com/ClementWalter/one-conv-cli) — All your LLM providers, one shared history <sub>Dec 27 · ★24</sub>
-- [**mcp-bridge**](https://github.com/ClementWalter/mcp-bridge) — Serve the <name>-cli tools as local MCP servers for Claude Desktop and Cowork <sub>Dec 24 · ★1</sub>
-- [**gdrive-cli**](https://github.com/ClementWalter/gdrive-cli) — Google Drive gateway CLI — docs, sheets, search, multi-account OAuth <sub>Dec 24 · ★1</sub>
+- [**one-conv-cli**](https://github.com/ClementWalter/one-conv-cli) — All your LLM providers, one shared history <sub>Dec 27 · ★27</sub>
 <!-- RECENT:END -->
 
 ### 🧭 previously
